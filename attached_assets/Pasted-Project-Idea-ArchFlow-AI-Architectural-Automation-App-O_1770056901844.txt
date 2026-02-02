@@ -1,0 +1,123 @@
+Project Idea: ArchFlow AI – Architectural Automation App
+Overview
+
+ArchFlow AI is a web-based application that uses AI agents to automate early-stage architectural workflows. The app helps architects and architecture students quickly generate design concepts, architectural narratives, and AI-ready visualization prompts based on simple project inputs. The goal is to reduce time spent on repetitive thinking tasks and accelerate the concept design phase.
+
+Problem
+
+Architects spend significant time:
+
+Writing concept descriptions
+
+Translating ideas into clear design logic
+
+Preparing prompts for AI image generation
+
+Repeating similar tasks for different projects
+
+These tasks are creative but highly repetitive and time-consuming.
+
+Solution
+
+ArchFlow AI provides an AI-driven assistant that converts basic project information into structured architectural outputs using multiple specialized AI agents.
+
+Core Features (MVP)
+
+Project Input Form
+
+Building type
+
+Site location & climate
+
+Total area / program
+
+Design constraints
+
+Concept inspiration (optional)
+
+AI Concept Generator
+
+Architectural concept narrative
+
+Design philosophy
+
+Spatial organization logic
+
+Massing and form strategy
+
+Sustainability & Context Agent
+
+Climate-based design responses
+
+Orientation and shading logic
+
+Passive design recommendations
+
+AI Visualization Prompt Generator
+
+High-quality prompts for:
+
+DALL·E
+
+Midjourney
+
+Stable Diffusion
+
+Style, mood, materials, lighting included
+
+Export Options
+
+Copy text
+
+Download PDF (optional phase)
+
+AI Agent Structure
+
+Agent 1 – Architectural Concept Agent
+Generates the main design idea and narrative.
+
+Agent 2 – Environmental Design Agent
+Adds climate, sustainability, and site logic.
+
+Agent 3 – Prompt Engineering Agent
+Converts the concept into image-generation prompts.
+
+Target Users
+
+Architecture students
+
+Junior architects
+
+Design studios
+
+Universities
+
+Technology Stack (Replit-Friendly)
+
+Frontend: React + Tailwind CSS
+
+Backend: Node.js or Python (FastAPI)
+
+AI: OpenAI API
+
+Deployment: Replit Hosting
+
+Why This App Works Well on Replit
+
+Clear agent-based logic
+
+Minimal external dependencies
+
+Easy to expand (BIM, Revit, IFC later)
+
+Ideal for AI automation demonstrations
+
+Future Extensions
+
+BIM model checking (Revit / IFC)
+
+Competition & RFP scouting
+
+Revit modeling guidance
+
+Team collaboration features
