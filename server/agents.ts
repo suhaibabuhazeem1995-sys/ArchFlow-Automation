@@ -63,10 +63,10 @@ export async function generatePrompts(project: Project, conceptData: any, sustai
     Sustainability: ${sustainabilityData.sustainabilityResponse}
 
     Generate 4 distinct, high-quality visualization prompts.
-    1. Exterior Eye-Level (Hero Shot)
-    2. Aerial/Bird's Eye View
-    3. Interior Main Space
-    4. Detail/Materiality Shot
+    1. Exterior Eye-Level (Hero Shot) - Photorealistic architectural visualization.
+    2. Urban Morphology/Massing Study - High-contrast diagrams showing form, grain, and context.
+    3. Conceptual Hand-Drawn Sketch - Loose, artistic charcoal or ink architectural sketches on vellum.
+    4. Detail/Materiality Shot - Close-up focus on texture, light, and joints.
 
     Output JSON with key:
     - imagePrompts: Array of 4 strings.
