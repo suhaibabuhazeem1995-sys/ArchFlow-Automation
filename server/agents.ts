@@ -39,8 +39,8 @@ export async function generateSustainability(project: Project, conceptData: any)
     Massing: ${conceptData.massingStrategy}
 
     Generate climate-based design responses.
-    Output JSON with keys:
-    - sustainabilityResponse: Detailed response covering orientation, shading, passive design, and materials.
+    Output JSON with key:
+    - sustainabilityResponse: A detailed bulleted list of strategies covering orientation, shading, passive design, and materials. Use markdown bullet points.
   `;
 
   const response = await openai.chat.completions.create({
