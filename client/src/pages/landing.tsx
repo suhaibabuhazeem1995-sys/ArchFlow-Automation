@@ -34,10 +34,11 @@ export default function Landing() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
           >
-            <h1 className="font-display text-5xl md:text-7xl font-bold leading-[1.1] mb-8 text-primary">
+            <h1 className="font-display text-5xl md:text-7xl font-bold leading-[1.1] mb-2 text-primary">
               The AI Architect's <br/>
               <span className="text-accent">Digital Studio</span>
             </h1>
+            <p className="text-xl font-medium text-muted-foreground mb-8">Done by: Arch. Suhaib Abuhazeem</p>
             <p className="text-xl text-muted-foreground mb-10 max-w-lg leading-relaxed">
               Transform strict constraints into visionary concepts. 
               ArchFlow automates the preliminary design phase, generating narratives, 
